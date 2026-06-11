@@ -1,0 +1,18 @@
+{
+  "name": "test",
+  "$schema": "./node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": ".",
+  "targets": {
+    "echo": {
+      "//": "",
+      "executor": "nx:run-commands",
+      "options": {
+        "commands": [
+          "echo $ONEPASS_VAULT"
+        ],
+        "parallel": false
+      }
+    },
+  }
+}
